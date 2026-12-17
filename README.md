@@ -22,4 +22,4 @@ kubectl apply -f service/service.yaml
 kubectl apply -f ingress/ingress.yaml
 ```
 ## Diagrama de Arquitectura
-![Arquitectura de Kubernetes](diagrama/arquitectura.png)
+![Arquitectura de Kubernetes](diagrama/Kubernetes%20Control%20Plane%20Architecture-2026-12-17-133654.png)
