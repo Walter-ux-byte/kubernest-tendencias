@@ -1,0 +1,7 @@
+# Evitar subir secretos reales o archivos sensibles
+*.env
+*.key
+*.pem
+*secret.local.yaml
+.DS_Store
+Thumbs.db
