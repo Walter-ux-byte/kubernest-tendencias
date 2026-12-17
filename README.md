@@ -20,6 +20,6 @@ kubectl apply -f pvc/pvc.yaml
 kubectl apply -f deployment/deployment.yaml
 kubectl apply -f service/service.yaml
 kubectl apply -f ingress/ingress.yaml
-
+```
 ## Diagrama de Arquitectura
 ![Arquitectura de Kubernetes](diagrama/arquitectura.png)
